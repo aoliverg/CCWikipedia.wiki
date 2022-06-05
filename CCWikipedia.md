@@ -11,7 +11,7 @@ A copy of this database can be downloaded from [http://lpg.uoc.edu/smarterp/CPfr
 
 ## 2. Downloading the corpus from Wikipedia
 
-To download the corpus from Wikipedia the programa CCWikipedia should be used. This program is distributed in two versions: the Python versin 3 file and an executable file for Windows.
+To download the corpus from Wikipedia the programa CCWikipedia should be used. This program is distributed in two versions: the Python versin 3 file and an executable file for Windows. A version with GUI interface and a version to be used in the terminal are available.
 
 The Python version can be run in any computer (Windows, Linux and Mac) having a Python version 3 interpreted installed (https://www.python.org/). The following requisites should be installed
 
@@ -19,9 +19,9 @@ The Python version can be run in any computer (Windows, Linux and Mac) having a 
 
 The Windows executable version can be used in any computer with a recent version of Windows.
 
-Once we start the program, the following interface appears:
+Once we start the program **createCCWCorpus-GUI**, the following interface appears:
 
-![](https://github.com/aoliverg/Smarterp-terminology-extraction/blob/main/CorpusFromWikipedia/CorpusFromWikipedia1.PNG)
+![](https://github.com/aoliverg/CCWikipedia/blob/main/createCCWCorpus-GUI.PNG)
 
 To create the corpus, the following stepts should be performed:
 
@@ -31,11 +31,30 @@ To create the corpus, the following stepts should be performed:
 * Set a language (using the same language codes used in Wikipedia) in the field **Lang**
 * Set the path and name of the file that will contain the list of articles using the button **Select article list**. The default name may be kept.
 * Set the otuput dir where the files containing the articles will be stored using the button **Output Dir*** 
-* Now the button **Calculate** may be clicked to calculate the overall number of categories and articles. After the calculation the interface would look like this:
-
-![](https://github.com/aoliverg/Smarterp-terminology-extraction/blob/main/CorpusFromWikipedia/CorpusFromWikipedia2.PNG)
-
+* Now the button **Calculate** may be clicked to calculate the overall number of categories and articles.
 * If you are satisfied with the number of articles, you can clic the button **Download**. The process of downloading the articles may take a long time.
+
+The same action can be performed with the version without GUI interface, using the program **createCCWCorpus.py** in a Terminal. The get the help of the program we can use the option -h.
+
+```
+python3 createCCWCorpus.py -h
+usage: createCCWCorpus.py [-h] -d FILENAME -c CATEGORIA --level LEVEL --lang LANG -o OUTDIR [-a ARTICLELIST]
+
+Script for the creation of parallel corpora from Wikipedia
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -d FILENAME, --database FILENAME
+                        The CCW sqlite database to use.
+  -c CATEGORIA, --categories CATEGORIA
+                        The categories to search for (a category or a list of categories separated by ,
+  --level LEVEL         The category level depth.
+  --lang LANG           The language (two letter ISO code used in Wikipedia.
+  -o OUTDIR, --output OUTDIR
+                        The name of the sqlite database to be created.
+  -a ARTICLELIST, --articlelist ARTICLELIST
+                        The name of the text file containing the list of files.
+```
 
 ## 3. dir2segtext
 
