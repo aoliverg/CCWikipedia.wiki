@@ -6,7 +6,7 @@ The goal of this piece of software is to create monolingual corpora from Wikiped
 
 To perform these actions, the program needs a database that is calculated from some files of the English Wikipedia dump (https://dumps.wikimedia.org/enwiki/) (namely the files langlinks.sql.gz and pages-articles.xml.bz2). At the end of this documentation the process of creation of this database is explained.
 
-A copy of this database can be downloaded from [http://lpg.uoc.edu/CPfromWiki202310.sqlite](http://lpg.uoc.edu/CPfromWiki202310.sqlite). 
+A copy of this database can be downloaded from [http://lpg.uoc.edu/CCWikipedia/CPfromWiki-20250301.sqlite](http://lpg.uoc.edu/CCWikipedia/CPfromWiki-20250301.sqlite). 
 
 
 ## 2. Downloading the corpus from Wikipedia
